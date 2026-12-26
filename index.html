@@ -36,6 +36,11 @@
   <meta name="twitter:title" content="ChatSeal - Secure Ephemeral Chat" />
   <meta name="twitter:description"
     content="Create secure, ephemeral chat rooms with end-to-end encryption. Messages disappear when you want them to." />
+
+  <!-- Self-hosted analytics. Room IDs are masked, and URLs never reach the next page's referrer. -->
+  <meta name="referrer" content="strict-origin" />
+  <script defer src="https://pebble.overlord.host/api/script.js?siteId=193a55429ca1"
+    data-mask-patterns='["/chat/*"]'></script>
 </head>
 
 <body>
